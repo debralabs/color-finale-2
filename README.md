@@ -123,3 +123,4 @@ The viewer goes black when the GPU cannot allocate a texture at the clip's resol
 Color Finale 2 is a product of Color Trix Ltd. Windows, macOS, and other product names are trademarks of their respective owners. Feature names and menu labels follow the vendor's current documentation.
 
 <!-- m:8cc1ddf952 -->
+
